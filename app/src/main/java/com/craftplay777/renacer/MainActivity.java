@@ -99,8 +99,9 @@ public class MainActivity extends Activity {
             TextView xpMonth = text(monthXp(i) + " XP", 14, GREEN_DARK, true);
             line.addView(xpMonth);
             month.setAlpha(unlocked ? 1f : 0.62f);
+            final boolean monthUnlocked = unlocked;
             month.setOnClickListener(v -> {
-                if (unlocked) showMonth(m);
+                if (monthUnlocked) showMonth(m);
                 else Toast.makeText(this, "Esta región todavía está bloqueada. Avanzá mes a mes.", Toast.LENGTH_SHORT).show();
             });
         }
